@@ -102,3 +102,16 @@ Antes de começar, você precisará ter instalado em sua máquina:
 Abra o seu terminal (Git Bash, CMD ou Terminal do Mac/Linux) e digite:
 ```bash
 git clone git@github.com:Ivictors/Biblioteca-POO.git
+
+## Padrão de documentação e configuração
+
+Este repositório existe para praticar orientação a objetos por meio de um sistema de biblioteca. O README acima apresenta o escopo, a arquitetura e as tecnologias específicas do projeto; esta seção padroniza o ponto de entrada para quem deseja reproduzi-lo localmente.
+
+### Clonar e configurar
+
+~~~powershell
+git clone https://github.com/Ivictors/Biblioteca-POO.git
+cd Biblioteca-POO
+~~~
+
+Consulte os pré-requisitos e comandos de execução descritos neste README antes de iniciar. Use variáveis de ambiente, arquivos locais ignorados pelo Git e serviços de desenvolvimento para credenciais; não substitua placeholders por segredos no README e não versione chaves, tokens ou senhas.
